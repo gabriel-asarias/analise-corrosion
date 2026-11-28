@@ -1,0 +1,25 @@
+# Arquivos que NÃO vão para o GitHub
+
+# dataset (413 MB, ~6 mil imagens de terceiros) -> fica no Drive / Roboflow
+# o divisao_dataset.csv (documenta a divisão) é a exceção e vai para o repositório
+dataset_corrosao/*
+!dataset_corrosao/divisao_dataset.csv
+!dataset_corrosao/data.yaml
+*.zip
+
+# vídeos (pesados e podem mostrar pessoas/casa) -> só o registro em CSV vai
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+videos/*.mkv
+quadros/
+
+# notebook antigo gerado sem contexto (tem caminho pessoal de outra pessoa)
+Untitled11.ipynb
+
+# arquivos automáticos do Jupyter / Python / sistema
+.ipynb_checkpoints/
+__pycache__/
+*.cache
+desktop.ini
+Thumbs.db

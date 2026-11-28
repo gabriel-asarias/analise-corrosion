@@ -1,0 +1,6 @@
+names:
+  0: corrosao
+path: /content/dataset_corrosao
+test: test/images
+train: train/images
+val: valid/images
