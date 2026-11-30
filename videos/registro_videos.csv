@@ -1,2 +1,3 @@
 ﻿nome_arquivo;link;autor_canal;licenca;tipo_peca;id_peca;tem_defeito;trechos_com_defeito;resolucao;iluminacao;conjunto;observacoes
-eixo01.mp4;https://www.youtube.com/watch?v=...;Nome do canal;CC BY;haste cilindro hidraulico;peca_A;sim;00:12-00:25;1920x1080;luz natural;treino;exemplo - apagar esta linha
+viga.mp4;-;gerado por IA (grupo);-;coluna metalica com base parafusada;peca_IA_1;sim;00:00-00:07.92;1280x720;luz natural;teste;video gerado por IA (provisorio) - ferrugem e tinta descascando o video todo - CONFERIR trechos
+vigas2.mp4;-;gerado por IA (grupo);-;estrutura metalica de galpao;peca_IA_2;nao;;1280x720;luz natural;teste;video gerado por IA (provisorio) - estrutura limpa, sem ferrugem
