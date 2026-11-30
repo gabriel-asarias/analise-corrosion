@@ -14,6 +14,9 @@ videos/*.mov
 videos/*.mkv
 quadros/
 
+# saídas do aplicativo (geradas a cada análise)
+resultado/app/
+
 # notebook antigo gerado sem contexto (tem caminho pessoal de outra pessoa)
 Untitled11.ipynb
 
